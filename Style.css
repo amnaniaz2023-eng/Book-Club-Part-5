@@ -1,0 +1,32 @@
+nav {
+    background-color: greenyellow;
+}
+
+#Videos {
+    background-color: aquamarine;
+}
+
+.main-section-content {
+    background-color: bisque;
+}
+
+* {
+    color: black;
+}
+
+h2,
+h3 {
+    background-color: lightgreen;
+}
+
+div:hover {
+    background-color: silver;
+}
+
+div h2 {
+    background-color: orange;
+}
+
+p:first-child {
+    background-color: springgreen;
+}
